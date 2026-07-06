@@ -4,3 +4,6 @@
 [submodule "metric-core/lib/openzeppelin-contracts"]
 	path = metric-core/lib/openzeppelin-contracts
 	url = https://github.com/OpenZeppelin/openzeppelin-contracts
+[submodule "metric-periphery/lib/metric-core"]
+	path = metric-periphery/lib/metric-core
+	url = https://github.com/Metric-OMM/metric-core.git
