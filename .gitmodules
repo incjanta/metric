@@ -1,0 +1,6 @@
+[submodule "metric-core/lib/forge-std"]
+	path = metric-core/lib/forge-std
+	url = https://github.com/foundry-rs/forge-std
+[submodule "metric-core/lib/openzeppelin-contracts"]
+	path = metric-core/lib/openzeppelin-contracts
+	url = https://github.com/OpenZeppelin/openzeppelin-contracts
