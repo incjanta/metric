@@ -18,7 +18,7 @@ ___
 
 ### Q: Are there any limitations on values set by admins (or other roles) in the codebase, including restrictions on array lengths?
 Factory Owner — trusted. Sets protocol fee defaults and fee caps, poolDeployer (once), protocol-level pause, treasury sweeps.
-Pool Admin — semi-trusted, bounded. Sets admin fees (capped), proposes PP changes (timelock-gated), pauses own pool (level 1), configures bin/extension params. Cannot exceed caps or bypass timelocks. If they can exceed caps or bypass timelocks and it leads to Medium or higher severity issue, then it can be valid.
+Pool Admin — semi-trusted, bounded. Sets admin fees (capped), proposes PP changes (timelock-gated), pauses own pool (level 1), configures bin/extension params. Cannot exceed caps or bypass timelocks. If they can exceed caps or bypass timelocks and it leads to Medium or higher severity issue, then it can be valid. Pools are expected to be set up correctly and non maliciously (by both the pool creator and the Pool admin), without abnormal values, and users are expected to apply due diligence when deciding whether they want to deposit in the pool or not. The finding can be valid only if the Pool admin can bypass the caps or honestly configured timelocks and it qualifies for Medium or higher severity.
 Oracle ADMIN_ROLE (providers/OracleBase) — trusted. Blacklist, integrators, approved factories, registration fee, withdrawEth.
 PriceProvider / AnchoredProvider factory (AccessControl) — trusted, but provider params are bounded (below).
 ___
